@@ -7,7 +7,7 @@
     <meta name="description" content="Hugo Gabrielidis — AI Scientist at cortAIx Labs, Thales. PhD in machine learning from CentraleSupélec / Université Paris-Saclay.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -20,34 +20,48 @@
         </nav>
     </header>
 
-    <main class="page">
-        <img src="images/myself.jpg" alt="Hugo Gabrielidis" class="portrait">
-        <h1>Hi, I'm Hugo.</h1>
+    <main class="home">
+        <section class="hero">
+            <div class="hero-text">
+                <p class="eyebrow">AI Scientist · cortAIx Labs, Thales</p>
+                <h1>I study how machines learn from <em>messy, physical data.</em></h1>
+                <p class="lead">PhD in machine learning from CentraleSupélec / Université Paris-Saclay: railway point clouds, seismic simulations, medical imaging. I build machine learning that holds up outside the lab.</p>
+                <div class="actions">
+                    <a href="#work" class="btn btn-primary">Read my work</a>
+                    <a href="mailto:hugo.gabrielidis@centralesupelec.fr" class="btn btn-secondary">Get in touch</a>
+                    <a href="mystuff/Resume.pdf" class="text-link">Download resume →</a>
+                </div>
+            </div>
+            <img src="images/myself.jpg" alt="Hugo Gabrielidis" class="portrait">
+        </section>
 
-        <div class="prose">
-            <p>I'm an AI scientist at cortAIx Labs, Thales, which I joined in September 2026.</p>
+        <section class="block" id="about">
+            <h2>About</h2>
+            <div class="prose">
+                <p>I'm an AI scientist at cortAIx Labs, Thales, which I joined in September 2026.</p>
 
-            <p>Before that I did a PhD at CentraleSupélec / Université Paris-Saclay, finished in
-            February 2026, on machine learning for next-generation railway design:
-            <a href="https://dl.acm.org/doi/10.1007/978-3-031-77731-8_16">segmenting large railway point clouds</a>
-            with semi-supervised learning, and
-            <a href="https://www.sciencedirect.com/science/article/pii/S001046552500431X">super-resolving 3D seismic wave simulations</a>
-            with Diffusion Transformers. Along the way I also worked on
-            <a href="https://www.sciencedirect.com/science/article/pii/S0957417425025242">artefact reduction in cone-beam CT</a>
-            with generative adversarial networks.</p>
+                <p>Before that I did a PhD at CentraleSupélec / Université Paris-Saclay, finished in
+                February 2026, on machine learning for next-generation railway design:
+                <a href="https://dl.acm.org/doi/10.1007/978-3-031-77731-8_16">segmenting large railway point clouds</a>
+                with semi-supervised learning, and
+                <a href="https://www.sciencedirect.com/science/article/pii/S001046552500431X">super-resolving 3D seismic wave simulations</a>
+                with Diffusion Transformers. Along the way I also worked on
+                <a href="https://www.sciencedirect.com/science/article/pii/S0957417425025242">artefact reduction in cone-beam CT</a>
+                with generative adversarial networks.</p>
 
-            <p>Earlier, I benchmarked federated learning as a research intern at Orange Innovation,
-            and studied computer science at the University of Cincinnati and computer engineering
-            at ENSEM Nancy. I live in Paris and speak French, English and German.</p>
+                <p>Earlier, I benchmarked federated learning as a research intern at Orange Innovation,
+                and studied computer science at the University of Cincinnati and computer engineering
+                at ENSEM Nancy. I live in Paris and speak French, English and German.</p>
 
-            <p>On the side, I keep a repository that
-            <a href="https://github.com/HugoGabrielidis16/Architecture_Implementation">re-implements classic deep learning architectures</a>
-            from their original papers, from AlexNet to Vision Transformers, and I once trained a
-            deep Q-learning agent to <a href="https://github.com/HugoGabrielidis16/Mario-RL">play Mario</a>.</p>
-        </div>
+                <p>On the side, I keep a repository that
+                <a href="https://github.com/HugoGabrielidis16/Architecture_Implementation">re-implements classic deep learning architectures</a>
+                from their original papers, from AlexNet to Vision Transformers, and I once trained a
+                deep Q-learning agent to <a href="https://github.com/HugoGabrielidis16/Mario-RL">play Mario</a>.</p>
+            </div>
+        </section>
 
-        <section>
-            <h2 class="label">Publications</h2>
+        <section class="block" id="work">
+            <h2>Publications</h2>
             <ul class="entries">
                 <li>
                     <a href="https://dl.acm.org/doi/10.1007/978-3-031-77731-8_16">Railway Point Cloud Segmentation</a>
@@ -64,8 +78,8 @@
             </ul>
         </section>
 
-        <section>
-            <h2 class="label">Writing</h2>
+        <section class="block" id="writing">
+            <h2>Writing</h2>
             <ul class="entries">
                 <li>
                     <a href="articles/understanding-point-cloud-segmentation.html">Understanding Point Cloud Segmentation for Railway Infrastructure</a>
@@ -82,8 +96,8 @@
             </ul>
         </section>
 
-        <section>
-            <h2 class="label">Elsewhere</h2>
+        <section class="block" id="contact">
+            <h2>Elsewhere</h2>
             <p class="elsewhere">
                 <a href="mailto:hugo.gabrielidis@centralesupelec.fr">Email</a>
                 <a href="https://github.com/HugoGabrielidis16/">GitHub</a>
